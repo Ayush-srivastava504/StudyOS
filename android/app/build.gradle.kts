@@ -22,7 +22,7 @@ val admobAppId: String = (project.findProperty("ADMOB_APP_ID") as String?)
 
 android {
     namespace = "com.studyos.studyos"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37 // flutter_local_notifications 23 + androidx.core 1.19 require 37; targetSdk unchanged
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
