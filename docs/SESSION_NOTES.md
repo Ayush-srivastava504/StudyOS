@@ -1,3 +1,10 @@
+# StudyOS — session handoff (29 Nov 2026)
+
+- Repo: github.com/Ayush-srivastava504/StudyOS (public). Build in the cloud: Actions → Build Android → Run workflow (tick "aab"). Secrets: KEYSTORE_BASE64, KEYSTORE_PASSWORD, KEY_PASSWORD, KEY_ALIAS.
+- compileSdk set to 37 (flutter_local_notifications 23 needs it; `android.suppressUnsupportedCompileSdk=37`), targetSdk unchanged. R8 keep rules in android/app/proguard-rules.pro.
+- Run 46199480604: signed APK + AAB in build/cloud/. Installed on phone RZGYC13J23J, launches with no crash. Manual feature test still to do.
+
+---
 # StudyOS — session handoff (21 Nov 2026)
 
 ## Status
